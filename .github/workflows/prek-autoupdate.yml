@@ -11,7 +11,7 @@ jobs:
       matrix:
         branch: ['8.1', '8.3', '2027']
       fail-fast: false
-    uses: coatl-dev/workflows/.github/workflows/prek-autoupdate.yml@c162b4f86c1f53e67214af8cf85fca77d41492d5 # v7.1.7
+    uses: coatl-dev/workflows/.github/workflows/prek-autoupdate.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
     with:
       autoupdate-branch:  '${{ matrix.branch }}'
       checkout-ref: ${{ matrix.branch }}
