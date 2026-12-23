@@ -4,8 +4,8 @@
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/ignition-api)](https://pypi.org/project/ignition-api/)
 [![PyPI - Version](https://img.shields.io/pypi/v/ignition-api)](https://pypi.org/project/ignition-api/)
 [![PyPI - Downloads](https://static.pepy.tech/badge/ignition-api)](https://pepy.tech/projects/ignition-api)
-[![ci](https://github.com/ignition-devs/ignition-api/actions/workflows/ci.yml/badge.svg?branch=8.3)](https://github.com/ignition-devs/ignition-api/actions/workflows/ci.yml)
-[![Join us on GitHub discussions](https://img.shields.io/badge/github-discussions-informational)](https://github.com/orgs/ignition-devs/discussions)
+[![ci](https://github.com/coatl-dev/ignition-api/actions/workflows/ci.yml/badge.svg?branch=8.3)](https://github.com/coatl-dev/ignition-api/actions/workflows/ci.yml)
+[![Join us on GitHub discussions](https://img.shields.io/badge/github-discussions-informational)](https://github.com/orgs/coatl-dev/discussions)
 
 ignition-api is a Python package that allows developers to get code completion
 for Ignition Scripting API functions in their IDE of choice.
@@ -182,11 +182,11 @@ trademark of Inductive Automation. This package is community-maintained and
 provided as-is for development assistance purposes.
 
 <!-- Links -->
-[CONTRIBUTING.md]: https://github.com/ignition-devs/ignition-api/blob/8.3/CONTRIBUTING.md#contributing-to-ignition-api
-[CONTRIBUTORS]: https://github.com/ignition-devs/ignition-api/graphs/contributors
-[Discussions]: https://github.com/orgs/ignition-devs/discussions
+[CONTRIBUTING.md]: https://github.com/coatl-dev/ignition-api/blob/8.3/CONTRIBUTING.md#contributing-to-ignition-api
+[CONTRIBUTORS]: https://github.com/coatl-dev/ignition-api/graphs/contributors
+[Discussions]: https://github.com/orgs/coatl-dev/discussions
 [`ignition-api-stubs`]: https://pypi.org/project/ignition-api-stubs
 [Ignition System Functions]: https://docs.inductiveautomation.com/docs/8.3/appendix/scripting-functions
-[LICENSE]: https://github.com/ignition-devs/ignition-api/blob/8.3/LICENSE
+[LICENSE]: https://github.com/coatl-dev/ignition-api/blob/8.3/LICENSE
 [Microsoft Open Source Code of Conduct]: https://opensource.microsoft.com/codeofconduct/
 [Python 2.7.18]: https://www.python.org/downloads/release/python-2718/
