@@ -1,6 +1,6 @@
 {
   "name": "ignition-api@2027",
-  "image": "quay.io/ignition-devs/devcontainer-base:python",
+  "image": "quay.io/coatldev/ignition-devcontainer-base:python",
   "workspaceMount": "source=${localWorkspaceFolder},target=${containerWorkspaceFolder},type=bind",
   "workspaceFolder": "/workspaces/ignition-api",
   "mounts": [

@@ -4,8 +4,8 @@
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/ignition-api-stubs)](https://pypi.org/project/ignition-api-stubs/)
 [![PyPI - Version](https://img.shields.io/pypi/v/ignition-api-stubs)](https://pypi.org/project/ignition-api-stubs/)
 [![PyPI - Downloads](https://pepy.tech/badge/ignition-api-stubs)](https://pepy.tech/project/ignition-api-stubs)
-[![ci](https://github.com/ignition-devs/ignition-api/actions/workflows/ci.yml/badge.svg?branch=8.3)](https://github.com/ignition-devs/ignition-api/actions/workflows/ci.yml)
-[![Join us on GitHub discussions](https://img.shields.io/badge/github-discussions-informational)](https://github.com/orgs/ignition-devs/discussions)
+[![ci](https://github.com/coatl-dev/ignition-api/actions/workflows/ci.yml/badge.svg?branch=8.3)](https://github.com/coatl-dev/ignition-api/actions/workflows/ci.yml)
+[![Join us on GitHub discussions](https://img.shields.io/badge/github-discussions-informational)](https://github.com/orgs/coatl-dev/discussions)
 
 This package contains a collection of [stubs] for [`ignition-api/2027`]. These
 files were generated using `mypy`'s [`stubgen`].
@@ -58,11 +58,11 @@ See the [LICENSE].
 See [CODE_OF_CONDUCT.md].
 
 <!-- Links -->
-[CODE_OF_CONDUCT.md]: https://github.com/ignition-devs/.github/blob/main/CODE_OF_CONDUCT.md
-[CONTRIBUTING.md]: https://github.com/ignition-devs/ignition-api/blob/2027/CONTRIBUTING.md
-[contributors]: https://github.com/ignition-devs/ignition-api/graphs/contributors
-[Discussions]: https://github.com/orgs/ignition-devs/discussions
-[`ignition-api/2027`]: https://github.com/ignition-devs/ignition-api/tree/2027
-[LICENSE]: https://github.com/ignition-devs/ignition-api/blob/2027/LICENSE
+[CODE_OF_CONDUCT.md]: https://github.com/coatl-dev/.github/blob/coatl/CODE_OF_CONDUCT.md
+[CONTRIBUTING.md]: https://github.com/coatl-dev/ignition-api/blob/2027/CONTRIBUTING.md
+[contributors]: https://github.com/coatl-dev/ignition-api/graphs/contributors
+[Discussions]: https://github.com/orgs/coatl-dev/discussions
+[`ignition-api/2027`]: https://github.com/coatl-dev/ignition-api/tree/2027
+[LICENSE]: https://github.com/coatl-dev/ignition-api/blob/2027/LICENSE
 [`stubgen`]: https://coatl-mypy.readthedocs.io/en/v0.971/stubgen.html
 [stubs]: https://www.python.org/dev/peps/pep-484/

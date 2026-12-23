@@ -41,8 +41,8 @@ dependencies = [
 ]
 urls.Documentation = "https://docs.inductiveautomation.com/docs/2027/appendix/scripting-functions"
 urls.Funding = "https://github.com/sponsors/cesarcoatl"
-urls.Source = "https://github.com/ignition-devs/ignition-api/tree/2027"
-urls.Tracker = "https://github.com/ignition-devs/ignition-api/issues"
+urls.Source = "https://github.com/coatl-dev/ignition-api/tree/2027"
+urls.Tracker = "https://github.com/coatl-dev/ignition-api/issues"
 
 [tool.setuptools]
 package-dir = { "" = "stubs" }
