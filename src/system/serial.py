@@ -220,8 +220,8 @@ def port(
     rest of the system to interact with that port.
 
     This function effectively combines the
-    system.serial.configureSerialPort, system.serial.openSerialPort,
-    and system.serial.closeSerialPort functions into a single call.
+    system.serial.configureSerialPort, system.serial.openSerialPort, and
+    system.serial.closeSerialPort functions into a single call.
 
     Intended to be used with the Python 'with' statement. The object
     aliased in the 'with' statement has special access to all of the

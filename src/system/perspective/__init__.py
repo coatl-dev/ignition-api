@@ -123,8 +123,8 @@ def authenticationChallenge(
         idp: The name of the IdP to use for this authentication
             challenge. If omitted, the Project default IdP will be used.
             Optional.
-        forceAuth: True if Ignition should ask the IdP to
-            re-authenticate the user, even if the user is already signed
+        forceAuth: True if Ignition should ask the IdP to re-
+            authenticate the user, even if the user is already signed
             into the IdP. False if Ignition should not ask the IdP to
             re-authenticate the user. If the IdP supports this option,
             the IdP will ask the user to re-enter their credentials,
@@ -139,8 +139,7 @@ def authenticationChallenge(
         payload: An opaque payload object that may contain any
             information. This object will be passed to the
             onAuthenticationChallengeCompleted session event script. The
-            payload should be a JSON-encodable data structure.
-            Optional.
+            payload should be a JSON-encodable data structure. Optional.
         framing: A string representing the type of framing that should
             be used. A value of "self" indicates that the same window
             should be used. A value of "new" indicates that a new tab
@@ -360,9 +359,9 @@ def login(sessionId="current_session", pageId="current_page", forceAuth=False):
             then the Identity Provider will ask the user to re-enter
             their credentials. If set to False, then the Gateway will
             request that the Identity Provider use the last provided
-            credentials for the Session, potentially allowing
-            re-authentication without requiring the user to re-type
-            their credentials. Note that support for this argument is
+            credentials for the Session, potentially allowing re-
+            authentication without requiring the user to re-type their
+            credentials. Note that support for this argument is
             determined by the Identity Provider; the IdP may choose to
             ignore this request. If this parameter is omitted, then the
             function will use the re-authentication setting defined
@@ -409,17 +408,6 @@ def navigate(
     # type: (...) -> None
     """Navigate the Session to a specified view or mounted page.
 
-    The function can be used in three different ways, depending on which
-    parameter is specified:
-        page: navigates to a perspective-page
-        url: navigates to a Web address, so the function can be used to
-            navigate the user to a Web portal, search engine, or other
-            Website. This parameter is specified via keyword argument
-        view: navigates to a view. Note that using this parameter does
-            not modify the Web browser's address bar, so the browser's
-            history will not contain a listing for the new view. This
-            parameter is specified via keyword argument
-
     Args:
         page: The URL of a Perspective page to navigate to.
         url: The URL of a Web address to navigate to. If the page or
@@ -434,14 +422,13 @@ def navigate(
         params: Used only in conjunction with the view parameter,
             Dictionary of values to pass to any parameters on the view.
             Optional.
-        sessionId: Identifier of the Session to target. If omitted
-            the current Session will be used automatically. When
-            targeting a different Session, then the pageId parameter
-            must be included in the call. Optional.
+        sessionId: Identifier of the Session to target. If omitted the
+            current Session will be used automatically. When targeting a
+            different Session, then the pageId parameter must be
+            included in the call. Optional.
         pageId: Identifier of the Page to target. If omitted, the
             current Page will be used automatically. Optional.
-        newTab: If True, opens the contents in a new tab.
-            Optional.
+        newTab: If True, opens the contents in a new tab. Optional.
     """
     builtins.print(page, url, view, params, sessionId, pageId, newTab)
 

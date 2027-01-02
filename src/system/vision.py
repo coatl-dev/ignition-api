@@ -328,8 +328,8 @@ def exit(force=False):
     You can use system.security.logout() to return to the login screen.
 
     Args:
-        force: If True, the shutdown-intercept script will be
-            skipped. Default is False. Optional.
+        force: If True, the shutdown-intercept script will be skipped.
+            Default is False. Optional.
     """
     print(force)
 
@@ -344,8 +344,7 @@ def exportCSV(filename, showHeaders, dataset):
 
     Args:
         filename: A suggested filename to save as.
-        showHeaders: If True, the CSV file will include a header
-            row.
+        showHeaders: If True, the CSV file will include a header row.
         dataset: The dataset to export.
 
     Returns:
@@ -373,8 +372,7 @@ def exportExcel(
 
     Args:
         filename: A suggested filename to save as.
-        showHeaders: If True, the spreadsheet will include a header
-            row.
+        showHeaders: If True, the spreadsheet will include a header row.
         dataset: Either a single dataset, or a list of datasets. When
             passing a list, each element represents a single sheet in
             the resulting workbook.
@@ -403,8 +401,7 @@ def exportHTML(
 
     Args:
         filename: A suggested filename to save as.
-        showHeaders: If True, the HTML table will include a header
-            row.
+        showHeaders: If True, the HTML table will include a header row.
         dataset: The dataset to export.
         title: The title for the HTML page.
 
@@ -453,8 +450,8 @@ def getAvailableTerms():
     translation system.
 
     Returns:
-         A collection of all of the terms available from the Translation
-         Manager, as strings.
+        A collection of all of the terms available from the Translation
+        Manager, as strings.
     """
     return ["term1", "term2"]
 
@@ -657,8 +654,8 @@ def getOpenedWindows():
     references to them.
 
     Returns:
-         A tuple of the opened windows. Not their names, but the actual
-         window objects themselves.
+        A tuple of the opened windows. Not their names, but the actual
+        window objects themselves.
     """
     return FPMIWindow("Main Window"), FPMIWindow("Other Window")
 
@@ -687,8 +684,8 @@ def getReadTimeout():
     operation to complete. The default is 60,000 ms (1 minute).
 
     Returns:
-         The current read timeout, in milliseconds. Default is 60,000 ms
-         (one minute).
+        The current read timeout, in milliseconds. Default is 60,000 ms
+        (one minute).
     """
     return 60000
 
@@ -876,7 +873,7 @@ def isOverlaysEnabled():
     system is currently enabled.
 
     Returns:
-         True if overlays are currently enabled.
+        True if overlays are currently enabled.
     """
     return False
 
@@ -897,7 +894,7 @@ def isTouchscreenMode():
     currently enabled.
 
     Returns:
-         True if the Client currently has Touch Screen mode activated.
+        True if the Client currently has Touch Screen mode activated.
     """
     return False
 
@@ -910,8 +907,8 @@ def lockScreen(obscure=False):
     or by scripting via the system.security.unlockScreen() function.
 
     Args:
-        obscure: If True, the locked screen will be opaque, otherwise
-            it will be partially visible. Optional.
+        obscure: If True, the locked screen will be opaque, otherwise it
+            will be partially visible. Optional.
     """
     print(obscure)
 
@@ -1288,8 +1285,7 @@ def setOverlaysEnabled(enabled):
     """Enables or disables the component quality overlay system.
 
     Args:
-        enabled: True to turn on Tag overlays, False to turn
-            them off.
+        enabled: True to turn on Tag overlays, False to turn them off.
     """
     print(enabled)
 
@@ -1301,8 +1297,7 @@ def setReadTimeout(readTimeout):
     Specified in milliseconds.
 
     Args:
-        readTimeout: The new read timeout, specified in
-            milliseconds.
+        readTimeout: The new read timeout, specified in milliseconds.
     """
     print(readTimeout)
 
@@ -1363,8 +1358,8 @@ def showConfirm(
         allowCancel: Show a cancel button in the dialog. Optional.
 
     Returns:
-        True if the user selected "Yes", False if the user
-        selected "No", None if the user selected "Cancel".
+        True if the user selected "Yes", False if the user selected
+        "No", None if the user selected "Cancel".
     """
     options = ["Yes", "No"]
 
@@ -1640,12 +1635,11 @@ def switchUser(
         password: The password to authenticate with.
         event: If specified, the enclosing window for this event's
             component will be closed in the switch user process.
-        hideError: If True, no error will be shown if the switch
-            user function fails. Default is False. Optional.
+        hideError: If True, no error will be shown if the switch user
+            function fails. Default is False. Optional.
 
     Returns:
-        False if the switch user operation failed, True
-        otherwise.
+        False if the switch user operation failed, True otherwise.
     """
     print(username, password, event, hideError)
     return True

@@ -34,9 +34,9 @@ def annotationPoint(
         startTime: The start time associated with the annotation.
         endTime: The end time associated with the annotation. If
             omitted, the annotation has no end time. Optional.
-        annotationType: A string used to categorize the annotation
-            (for example, "marker", "note", or "event"). If omitted,
-            "marker" is used. Optional.
+        annotationType: A string used to categorize the annotation (for
+            example, "marker", "note", or "event"). If omitted, "marker"
+            is used. Optional.
         data: A string payload associated with the annotation. This can
             contain plain text or structured data, such as JSON. If
             omitted, an empty string is used. Optional.
