@@ -222,7 +222,7 @@ class DatasetUtilities(Object):
 
             Returns:
                 If the given column is a numeric type or a Date, then
-                    the value will be returned as a double.
+                the value will be returned as a double.
 
             Raises:
                 IllegalArgumentException: if the value at row, col is

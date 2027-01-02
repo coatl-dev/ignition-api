@@ -234,8 +234,8 @@ def deleteTags(tagPaths):
             are to be removed.
 
     Returns:
-         A List of QualityCode objects, one for each Tag in the list,
-         that is representative of the result of the operation.
+        A List of QualityCode objects, one for each Tag in the list,
+        that is representative of the result of the operation.
     """
     print(tagPaths)
     return [QualityCode() for _ in tagPaths]
@@ -306,8 +306,8 @@ def getConfiguration(
             uses of this function at different paths. Optional.
 
     Returns:
-         A List of Tag dictionaries. Nested Tags are placed in a list
-         marked as "tags" in the dictionary.
+        A List of Tag dictionaries. Nested Tags are placed in a list
+        marked as "tags" in the dictionary.
     """
     return (
         [
@@ -364,7 +364,7 @@ def isOverlaysEnabled():
     system is currently enabled.
 
     Returns:
-         True if overlays are currently enabled.
+        True if overlays are currently enabled.
     """
     return False
 
@@ -416,9 +416,9 @@ def query(
             Optional.
         limit: Maximum results to return. If more results are possible,
             the result will have a continuation point set. Optional.
-        continuation: The Tag ID of a previously returned
-            continuation point, to continue the associated query from
-            that point. Optional.
+        continuation: The Tag ID of a previously returned continuation
+            point, to continue the associated query from that point.
+            Optional.
 
     Returns:
         A dataset representing the results of the query.
@@ -488,9 +488,9 @@ def queryTagCalculations(
             for. The resulting dataset will have a row for each Tag, and
             a column for each calculation.
         calculations: An array of calculations (aggregation functions)
-            to execute for each Tag. Valid values are: "Average"
-            (time-weighted), "MinMax", "LastValue", "SimpleAverage",
-            "Sum", "Minimum", "Maximum", "DurationOn", "DurationOff",
+            to execute for each Tag. Valid values are: "Average" (time-
+            weighted), "MinMax", "LastValue", "SimpleAverage", "Sum",
+            "Minimum", "Maximum", "DurationOn", "DurationOff",
             "CountOn", "CountOff", "Count", "Range", "Variance",
             "StdDev", "PctGood", and "PctBad".
         startDate: The starting point for the calculation window. If
@@ -550,8 +550,7 @@ def queryTagDensity(paths, startDate, endDate):
     """Queries the Tag history system for information about the density
     of data.
 
-    In other words, how much data is available for a given time
-    span.
+    In other words, how much data is available for a given time span.
 
     This function is called with a list of Tag paths, and a start and
     end date. The result set is a two column dataset specifying the
@@ -789,8 +788,7 @@ def setOverlaysEnabled(enabled):
     """Enables or disables the component quality overlay system.
 
     Args:
-        enabled: True to turn on Tag overlays, False to turn
-            them off.
+        enabled: True to turn on Tag overlays, False to turn them off.
     """
     print(enabled)
 

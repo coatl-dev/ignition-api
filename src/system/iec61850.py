@@ -93,8 +93,9 @@ def operate(
 ):
     # type: (...) -> None
     """This function operates on the IEC 61850 device control
-    immediately, such as to change the position of a switch. This can be
-    done directly, or following a select command.
+    immediately, such as to change the position of a switch.
+
+    This can be done directly, or following a select command.
 
     Args:
         deviceName: Name of the configured IEC 61850 device.
@@ -135,8 +136,9 @@ def select(
 ):
     # type: (...) -> None
     """Select an SBO type control to prepare it for a subsequent operate
-    command for a configured IEC 61850 device. These selections can be
-    removed by using the cancel function.
+    command for a configured IEC 61850 device.
+
+    These selections can be removed by using the cancel function.
 
     Args:
         deviceName: Name of the configured IEC 61850 device.

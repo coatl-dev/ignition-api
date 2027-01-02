@@ -169,8 +169,8 @@ class Dataset(object):
             col: The column index. Zero-based index.
 
         Returns:
-            If the given column is a numeric type or a Date, then
-                the value will be returned as a double.
+            If the given column is a numeric type or a Date, then the
+            value will be returned as a double.
 
         Raises:
             NotImplementedError: If the method is not implemented.
@@ -331,8 +331,8 @@ class AbstractDataset(Dataset):
             col: The column index. Zero-based index.
 
         Returns:
-            If the given column is a numeric type or a Date, then
-                the value will be returned as a double.
+            If the given column is a numeric type or a Date, then the
+            value will be returned as a double.
 
         Raises:
             IllegalArgumentException: if the value at row, col is not a

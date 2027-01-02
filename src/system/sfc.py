@@ -154,10 +154,10 @@ def setVariables(
 
     Args:
         instanceId: The instance identifier of the chart.
-        stepId: The id for a step inside of a chart. If omitted
-            the function will target a chart scoped variable.
-        variableMap: A dictionary containing the name:value pairs
-            of the variables to set.
+        stepId: The id for a step inside of a chart. If omitted the
+            function will target a chart scoped variable.
+        variableMap: A dictionary containing the name:value pairs of the
+            variables to set.
     """
     print(instanceId, stepId, variableMap)
 

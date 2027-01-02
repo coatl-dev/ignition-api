@@ -174,8 +174,8 @@ def editHoliday(holidayName, holiday):
     """Allows a holiday to be edited.
 
     Args:
-        holidayName: The name of the holiday to edit. Name is
-            case-sensitive.
+        holidayName: The name of the holiday to edit. Name is case-
+            sensitive.
         holiday: The edited holiday, as a HolidayModel object.
 
     Returns:
@@ -217,8 +217,8 @@ def editSchedule(scheduleName, schedule):
     """Allows a schedule to be edited.
 
     Args:
-        scheduleName: The name of the schedule to edit. Name is
-            case-sensitive.
+        scheduleName: The name of the schedule to edit. Name is case-
+            sensitive.
         schedule: The schedule to add. Can be a BasicScheduleModel or
             CompositeScheduleModel object (or any other class that
             extends AbstractScheduleModel).
@@ -324,16 +324,16 @@ def getSchedule(scheduleName):
     """Returns a specific schedule.
 
     Args:
-        scheduleName: The name of the schedule to return.
-            Case-sensitive.
+        scheduleName: The name of the schedule to return. Case-
+            sensitive.
 
     Returns:
-         The schedule, which can be a BasicSchedule, CompositeSchedule,
-         or another type registered by a module. If a schedule was not
-         found, the function will return None if called from a Vision
-         Client or the Designer. if called in from a Perspective Session
-         or anywhere else in the Gateway scope, will throw an
-         IllegalArgumentException.
+        The schedule, which can be a BasicSchedule, CompositeSchedule,
+        or another type registered by a module. If a schedule was not
+        found, the function will return None if called from a Vision
+        Client or the Designer. if called in from a Perspective Session
+        or anywhere else in the Gateway scope, will throw an
+        IllegalArgumentException.
     """
     print(scheduleName)
     return BasicScheduleModel()
@@ -408,8 +408,10 @@ def getUser(userSource, username):
 def getUserSources():
     # type: () -> List[UserSourceMeta]
     """Returns a sequence of objects representing all of the user source
-    profiles configured in the Gateway. Each object has a "name"
-    property, a "description" property, and a "type" property.
+    profiles configured in the Gateway.
+
+    Each object has a "name" property, a "description" property, and a
+    "type" property.
 
     Returns:
         A List of all user source profiles configured in the system in
@@ -449,8 +451,8 @@ def isUserScheduled(user, date=None):
     Args:
         user: The User object to check for on the schedule.
         date: The date to check schedules for. May be a Java Date or
-            Unix Time in ms. If omitted, the current date and time
-            will be used. Optional.
+            Unix Time in ms. If omitted, the current date and time will
+            be used. Optional.
 
     Returns:
         True if the user is scheduled for the specified date, False if
@@ -503,8 +505,8 @@ def removeSchedule(scheduleName):
     deleted until they are removed from the Composite Schedule.
 
     Args:
-        scheduleName: The name of the schedule to delete. Name is
-            case-sensitive.
+        scheduleName: The name of the schedule to delete. Name is case-
+            sensitive.
 
     Returns:
         A UIResponse object with lists of warnings, errors, and info
