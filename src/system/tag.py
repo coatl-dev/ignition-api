@@ -155,8 +155,8 @@ def deleteTags(tagPaths):
             are to be removed.
 
     Returns:
-         A List of QualityCode objects, one for each Tag in the list,
-         that is representative of the result of the operation.
+        A List of QualityCode objects, one for each Tag in the list,
+        that is representative of the result of the operation.
     """
     print(tagPaths)
     return [QualityCode() for _ in tagPaths]
@@ -231,8 +231,8 @@ def getConfiguration(
             this parameter is ignored. Optional.
 
     Returns:
-         A List of Tag dictionaries. Nested Tags are placed in a list
-         marked as "tags" in the dictionary.
+        A List of Tag dictionaries. Nested Tags are placed in a list
+        marked as "tags" in the dictionary.
     """
     return (
         [
@@ -330,9 +330,9 @@ def query(
             Optional.
         limit: Maximum results to return. If more results are possible,
             the result will have a continuation point set. Optional.
-        continuation: The Tag ID of a previously returned
-            continuation point, to continue the associated query from
-            that point. Optional.
+        continuation: The Tag ID of a previously returned continuation
+            point, to continue the associated query from that point.
+            Optional.
 
     Returns:
         A dataset representing the results of the query.

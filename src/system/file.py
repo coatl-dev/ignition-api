@@ -157,8 +157,8 @@ def writeFile(
         filepath: The path of the file to write to.
         data: The character or binary content to write to the file.
         append: If True, the file will be appended to if it already
-            exists. If False, the file will be overwritten if it
-            exists. The default is False. Optional.
+            exists. If False, the file will be overwritten if it exists.
+            The default is False. Optional.
         encoding: The character encoding of the file to write. Will
             throw an exception if the string does not represent a
             supported encoding. Common encodings are "UTF-8",

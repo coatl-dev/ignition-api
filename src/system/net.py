@@ -164,10 +164,9 @@ def sendEmail(
         priority: Priority for the message, from "1" to "5", with "1"
             being highest priority. Defaults to "3" (normal) priority.
             Optional.
-        smtpProfile: If specified, the named SMTP profile defined
-            in the Gateway will be used. If this keyword is present, the
-            smtp, username, and password keywords will be ignored.
-            Optional.
+        smtpProfile: If specified, the named SMTP profile defined in the
+            Gateway will be used. If this keyword is present, the smtp,
+            username, and password keywords will be ignored. Optional.
         cc: A list of email addresses to carbon copy. Only available if
             a smtpProfile is used. Optional.
         bcc: A list of email addresses to blind carbon copy. Only

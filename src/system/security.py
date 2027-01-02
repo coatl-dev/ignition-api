@@ -38,7 +38,6 @@ def getUserRoles(
         timeout: Timeout for Client-to-Gateway communication. Default is
             60,000ms. Optional.
 
-
     Returns:
         A list of the roles that this user has, if the user
         authenticates successfully. Otherwise, returns None.
