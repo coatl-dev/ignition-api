@@ -271,9 +271,9 @@ def queryStatus(
             Diagnostic(0), Low(1), Medium(2), High(3), Critical(4).
             Optional.
         state: A list of states to allow. Optional.
-        path: A list of possible source paths to search at. The
-            wildcard "*" may be used. Works the same as the source
-            argument, and either can be used. Optional.
+        path: A list of possible source paths to search at. The wildcard
+            "*" may be used. Works the same as the source argument, and
+            either can be used. Optional.
         source: A list of possible source paths to search at. The
             wildcard "*" may be used. Works the same as the path
             argument, and either can be used. Optional.

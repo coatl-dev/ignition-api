@@ -185,8 +185,8 @@ def httpDelete(
             header. Optional.
         connectTimeout: The timeout for connecting to the URL in
             milliseconds. Default is 10,000. Optional.
-        readTimeout: The read timeout for the operation in
-            milliseconds. Default is 60,000. Optional.
+        readTimeout: The read timeout for the operation in milliseconds.
+            Default is 60,000. Optional.
         username: If specified, the call will attempt to authenticate
             with basic HTTP authentication. Optional.
         password: The password used for basic HTTP authentication, if
@@ -429,10 +429,9 @@ def sendEmail(
         priority: Priority for the message, from "1" to "5", with "1"
             being highest priority. Defaults to "3" (normal) priority.
             Optional.
-        smtpProfile: If specified, the named SMTP profile defined
-            in the Gateway will be used. If this keyword is present, the
-            smtp, username, and password keywords will be ignored.
-            Optional.
+        smtpProfile: If specified, the named SMTP profile defined in the
+            Gateway will be used. If this keyword is present, the smtp,
+            username, and password keywords will be ignored. Optional.
         cc: A list of email addresses to carbon copy. Only available if
             a smtpProfile is used. Optional.
         bcc: A list of email addresses to blind carbon copy. Only

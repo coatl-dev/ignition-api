@@ -232,8 +232,8 @@ def isDaylightTime(date=None):
             Optional.
 
     Returns:
-        True if date is observing Daylight Saving Time in the
-        current timezone, False otherwise.
+        True if date is observing Daylight Saving Time in the current
+        timezone, False otherwise.
     """
     print(date)
     _date = _now()
@@ -276,8 +276,8 @@ def format(date, format="yyyy-MM-dd HH:mm:ss"):
     The pattern is a format that is full of various placeholders that
     display different parts of the date. These are case-sensitive. These
     placeholders can be repeated for a different effect. For example, M
-    will give you 1-12, MM will give you 01-12, MMM will give you
-    Jan-Dec, MMMM will give you January-December.
+    will give you 1-12, MM will give you 01-12, MMM will give you Jan-
+    Dec, MMMM will give you January-December.
 
     Note:
         The functions above are based off the Java class
@@ -287,8 +287,8 @@ def format(date, format="yyyy-MM-dd HH:mm:ss"):
     Args:
         date: The date to format.
         format: A format string such as "yyyy-MM-dd HH:mm:ss". The
-            format argument is optional. The default is
-            "yyyy-MM-dd HH:mm:ss". Optional.
+            format argument is optional. The default is "yyyy-MM-dd
+            HH:mm:ss". Optional.
 
     Returns:
         A string representing the formatted datetime.
@@ -379,8 +379,8 @@ def getDate(year, month, day):
     Args:
         year: The year for the new date.
         month: The month of the new date. January is month 0.
-        day: The day of the month for the new date. The first day
-            of the month is day 1.
+        day: The day of the month for the new date. The first day of the
+            month is day 1.
 
     Returns:
         A new date, set to midnight of that day.
@@ -556,7 +556,7 @@ def getTimezoneRawOffset():
     Daylight Saving Time into account.
 
     Returns:
-         The timezone offset.
+        The timezone offset.
     """
     return float(0)
 
@@ -731,9 +731,9 @@ def parse(
         dateString: The string to parse into a date.
         formatString: Format string used by the parser. Default is
             "yyyy-MM-dd HH:mm:ss". Optional.
-        locale: Locale used for parsing. Can be the locale name
-            such as 'fr', or the Java Locale such as 'Locale.FRENCH'.
-            Default is 'Locale.ENGLISH'. Optional.
+        locale: Locale used for parsing. Can be the locale name such as
+            'fr', or the Java Locale such as 'Locale.FRENCH'. Default is
+            'Locale.ENGLISH'. Optional.
 
     Returns:
         The parsed date.

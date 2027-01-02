@@ -141,8 +141,8 @@ def confirm(
         allowCancel: Show a cancel button in the dialog. Optional.
 
     Returns:
-        True if the user selected "Yes", False if the user
-        selected "No", None if the user selected "Cancel".
+        True if the user selected "Yes", False if the user selected
+        "No", None if the user selected "Cancel".
     """
     options = ["Yes", "No"]
 
@@ -305,8 +305,8 @@ def getOpenedWindows():
     references to them.
 
     Returns:
-         A tuple of the opened windows. Not their names, but the actual
-         window objects themselves.
+        A tuple of the opened windows. Not their names, but the actual
+        window objects themselves.
     """
     return FPMIWindow("Main Window"), FPMIWindow("Other Window")
 
@@ -469,7 +469,7 @@ def isTouchscreenModeEnabled():
     currently enabled.
 
     Returns:
-         True if the Client currently has Touch Screen mode activated.
+        True if the Client currently has Touch Screen mode activated.
     """
     return False
 

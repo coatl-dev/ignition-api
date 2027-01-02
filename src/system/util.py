@@ -177,8 +177,8 @@ def exit(force=False):
     You can use system.security.logout() to return to the login screen.
 
     Args:
-        force: If True, the shutdown-intercept script will be
-            skipped. Default is False. Optional.
+        force: If True, the shutdown-intercept script will be skipped.
+            Default is False. Optional.
     """
     print(force)
 
@@ -201,8 +201,8 @@ def getAvailableTerms():
     translation system.
 
     Returns:
-         A collection of all of the terms available from the Translation
-         Manager, as strings.
+        A collection of all of the terms available from the Translation
+        Manager, as strings.
     """
     return ["term1", "term2"]
 
@@ -375,6 +375,7 @@ def getLogger(name):
 def getModules():
     # type: () -> BasicDataset
     """Returns a dataset of information about each installed module.
+
     Each row represents a single module.
 
     Returns:
@@ -446,8 +447,8 @@ def getReadTimeout():
     operation to complete. The default is 60,000 ms (1 minute).
 
     Returns:
-         The current read timeout, in milliseconds. Default is 60,000 ms
-         (one minute).
+        The current read timeout, in milliseconds. Default is 60,000 ms
+        (one minute).
     """
     return 60000
 
@@ -798,8 +799,8 @@ def sendMessage(
 
     Returns:
         A List of strings containing information about each system that
-        was selected for delivery, where each List item is
-        comma-delimited.
+        was selected for delivery, where each List item is comma-
+        delimited.
     """
     print(
         project,
@@ -999,8 +1000,7 @@ def setReadTimeout(readTimeout):
     Specified in milliseconds.
 
     Args:
-        readTimeout: The new read timeout, specified in
-            milliseconds.
+        readTimeout: The new read timeout, specified in milliseconds.
     """
     print(readTimeout)
 

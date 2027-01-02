@@ -213,8 +213,8 @@ def readProcessed(
             value should cover.
         aggregates: A list which should be one-to-one with the item ids
             requested, specifying the integer id of the aggregation
-            function to use. The aggregation ids are defined in the
-            OPC-HDA specification. The list of aggregates can also be
+            function to use. The aggregation ids are defined in the OPC-
+            HDA specification. The list of aggregates can also be
             obtained by calling system.opchda.getAggregates().
 
     Returns:

@@ -60,7 +60,6 @@ def getUserRoles(
         timeout: Timeout for Client-to-Gateway communication. Default is
             60,000ms. Optional.
 
-
     Returns:
         A list of the roles that this user has, if the user
         authenticates successfully. Otherwise, returns None.
@@ -97,8 +96,8 @@ def lockScreen(obscure=False):
     or by scripting via the system.security.unlockScreen() function.
 
     Args:
-        obscure: If True, the locked screen will be opaque, otherwise
-            it will be partially visible. Optional.
+        obscure: If True, the locked screen will be opaque, otherwise it
+            will be partially visible. Optional.
     """
     print(obscure)
 
@@ -135,12 +134,11 @@ def switchUser(
         password: The password to authenticate with.
         event: If specified, the enclosing window for this event's
             component will be closed in the switch user process.
-        hideError: If True, no error will be shown if the switch
-            user function fails. Default is False. Optional.
+        hideError: If True, no error will be shown if the switch user
+            function fails. Default is False. Optional.
 
     Returns:
-        False if the switch user operation failed, True
-        otherwise.
+        False if the switch user operation failed, True otherwise.
     """
     print(username, password, event, hideError)
     return True
