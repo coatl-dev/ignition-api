@@ -196,20 +196,20 @@ def beginNamedQueryTransaction(*args, **kwargs):
 
     When calling from Vision use:
     system.db.beginNamedQueryTransaction([database], [isolationLevel],
-                                         [timeout])
+    [timeout])
 
     When calling from Perspective or Gateway scope use:
     system.db.beginNamedQueryTransaction(project, database,
-                                        [isolationLevel], [timeout])
+    [isolationLevel], [timeout])
 
     Args:
         *args: Variable length argument list.
         **kwargs: Arbitrary keyword arguments.
 
     Returns:
-         The new transaction ID. You'll use this ID as the "tx" argument
-         for all other calls to have them execute against this
-         transaction.
+        The new transaction ID. You'll use this ID as the "tx" argument
+        for all other calls to have them execute against this
+        transaction.
     """
     print(args, kwargs)
     return "transaction_id"
@@ -402,14 +402,14 @@ def execScalar(
         tx: A transaction ID, obtained from beginNamedQueryTransaction.
             If not specified, will not be part of a transaction.
             Optional.
-        project: An optional project name that the query exists in.
-            When run in the Gateway scope, if project is not included,
-            either an associated project or the gateway scripting
-            project will be used. Optional.
+        project: An optional project name that the query exists in. When
+            run in the Gateway scope, if project is not included, either
+            an associated project or the gateway scripting project will
+            be used. Optional.
 
     Returns:
-        The scalar result of the query; either a single value or None
-        if no rows were returned.
+        The scalar result of the query; either a single value or None if
+        no rows were returned.
     """
     print(path, parameters, tx, project)
     return 42
@@ -706,8 +706,8 @@ def runScalarPrepQuery(
             executed in its own transaction. Optional.
 
     Returns:
-         The value from the first row and first column of the results.
-         Returns None if no rows were returned.
+        The value from the first row and first column of the results.
+        Returns None if no rows were returned.
     """
     print(query, args, database, tx)
     return 42

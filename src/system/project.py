@@ -23,13 +23,13 @@ def getProjectName():
     Resources that run in the Gateway scope, but are configured in a
     singular project (such as a report), will use that project's name.
 
-    When called from a scope that does not have an associated project
-    (a Tag Event Script), the function will return the name of the
-    Gateway scripting project. If a Gateway scripting project has not
-    been configured, then returns an empty string.
+    When called from a scope that does not have an associated project (a
+    Tag Event Script), the function will return the name of the Gateway
+    scripting project. If a Gateway scripting project has not been
+    configured, then returns an empty string.
 
     Returns:
-         The name of the currently running project.
+        The name of the currently running project.
     """
     return "MyProject"
 
@@ -46,8 +46,8 @@ def getProjectNames():
     disabled projects in the results.
 
     Returns:
-         A list containing string representations of project names on
-         the Gateway.
+        A list containing string representations of project names on the
+        Gateway.
     """
     return ["MyProject", "DisabledProject"]
 
@@ -55,10 +55,11 @@ def getProjectNames():
 def requestScan(timeout=10):
     # type: (int) -> None
     """Requests a manual scan of the projects directory in order to
-    refresh projects and their resources. If a scan is currently
-    running, this method has no effect and will return when the in-
-    progress scan has finished. This function blocks the current thread
-    until a scan has completed.
+    refresh projects and their resources.
+
+    If a scan is currently running, this method has no effect and will
+    return when the in- progress scan has finished. This function blocks
+    the current thread until a scan has completed.
 
     Args:
         timeout: The amount of time, in seconds, to block the current

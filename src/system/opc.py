@@ -64,8 +64,9 @@ def browseServer(
 ):
     # type: (...) -> BrowseServerResult
     """When called from a Vision Client, returns a list of
-    OPCBrowseElement objects for the given Server. Otherwise, returns a
-    list of PyOPCTag.
+    OPCBrowseElement objects for the given Server.
+
+    Otherwise, returns a list of PyOPCTag.
 
     Args:
         opcServer: The name of the OPC Server connection.
