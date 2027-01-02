@@ -298,9 +298,9 @@ def updateMany(
             configurations. Optional.
 
     Returns:
-         Result of update action formatted as a PyDictionary with keys
-         'acknowledged', 'modifiedCount', 'matchedCount', and
-         'upsertedId'.
+        Result of update action formatted as a PyDictionary with keys
+        'acknowledged', 'modifiedCount', 'matchedCount', and
+        'upsertedId'.
     """
     print(connector, collection, filter, updates, options)
     return {

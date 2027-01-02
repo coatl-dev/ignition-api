@@ -194,8 +194,7 @@ def dataSetToHTML(showHeaders, dataset, title):
     Uses the <table> element to create a data table page.
 
     Args:
-        showHeaders: If True, the HTML table will include a header
-            row.
+        showHeaders: If True, the HTML table will include a header row.
         dataset: The dataset to export.
         title: The title for the HTML page.
 
@@ -309,9 +308,9 @@ def formatDates(dataset, dateFormat, locale=Locale.ENGLISH):
 
     Args:
         dataset: The starting dataset to format.
-        dateFormat: A valid Java DateFormat string such as
-            "yyyy-MM-dd HH:mm:ss". See system.date.format for more
-            information on the valid characters.
+        dateFormat: A valid Java DateFormat string such as "yyyy-MM-dd
+            HH:mm:ss". See system.date.format for more information on
+            the valid characters.
         locale: The Locale to use for formatting. If no Locale is
             specified, the default Locale will be used. Optional.
 
@@ -384,7 +383,7 @@ def setValue(
         value: The new value for the specified row/column.
 
     Returns:
-         A new dataset, with the new value set at the given location.
+        A new dataset, with the new value set at the given location.
     """
     print(dataset, rowIndex, columnNameOrIndex, value)
     return Dataset()
@@ -443,15 +442,15 @@ def toCSV(
 
     Args:
         dataset: The dataset to export to CSV.
-        showHeaders: If set to True, a header row will be present in
-            the CSV. Default is True. Optional.
+        showHeaders: If set to True, a header row will be present in the
+            CSV. Default is True. Optional.
         forExport: If set to True, extra header information will be
             present in the CSV data which is necessary for the CSV to be
             compatible with the fromCSV method. Overrides showHeaders.
             Default is False. Optional.
         localized: If set to True, the string representations of the
-            values in the CSV data will be localized. Default is
-            False. Optional.
+            values in the CSV data will be localized. Default is False.
+            Optional.
 
     Returns:
         The CSV data as a string.
@@ -498,9 +497,9 @@ def toExcel(
             If False, the header row will be omitted.
         dataset: A sequence of one or more datasets, one for each sheet
             in the resulting workbook.
-        nullsEmpty: If True, the spreadsheet will leave cells with
-            NULL values empty, instead of allowing Excel to provide a
-            default value like 0. Defaults to False. Optional.
+        nullsEmpty: If True, the spreadsheet will leave cells with NULL
+            values empty, instead of allowing Excel to provide a default
+            value like 0. Defaults to False. Optional.
         sheetNames: Expects a list of strings, where each string is a
             name for one of the datasets. When used, there must be an
             equal number of string names in sheetName as there are
@@ -538,8 +537,8 @@ def updateRow(dataset, rowIndex, changes):
             their values will be used to update the row.
 
     Returns:
-         A new dataset with the values at the specified row updated
-         according to the values in the dictionary.
+        A new dataset with the values at the specified row updated
+        according to the values in the dictionary.
     """
     print(dataset, rowIndex, changes)
     return Dataset()

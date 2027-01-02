@@ -45,14 +45,14 @@ def sendMessage(
             match the agent resource name in the Gateway configuration
             tree.
         prompt: The prompt to send to the agent.
-        modelOverride: Overrides the agent's configured modelId for
-            this value. Optional.
+        modelOverride: Overrides the agent's configured modelId for this
+            value. Optional.
         timeoutSecs: This value is accepted for stability, but is not
             currently enforced. Optional.
 
     Returns:
-        The model's final text reply, after the agent has dispatched
-        any tool calls.
+        The model's final text reply, after the agent has dispatched any
+        tool calls.
     """
     print(agent, prompt, modelOverride, timeoutSecs)
     return ""

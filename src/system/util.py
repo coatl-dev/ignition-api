@@ -504,8 +504,8 @@ def sendMessage(
 
     Returns:
         A List of strings containing information about each system that
-        was selected for delivery, where each List item is
-        comma-delimited.
+        was selected for delivery, where each List item is comma-
+        delimited.
     """
     print(
         project,

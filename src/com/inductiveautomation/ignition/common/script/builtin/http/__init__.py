@@ -302,12 +302,12 @@ class JythonHttpClient(Object):
                 False. Optional.
             username: A string indicating the username to use for
                 authentication if the remote server requests
-                authentication; specifically, by responding with a
-                WWW-Authenticate or Proxy-Authenticate header. Only
-                supports Basic authentication. If username is specified
-                but not password, an empty string will be used for the
-                password in the Basic Authentication response. Defaults
-                to None. Optional.
+                authentication; specifically, by responding with a WWW-
+                Authenticate or Proxy-Authenticate header. Only supports
+                Basic authentication. If username is specified but not
+                password, an empty string will be used for the password
+                in the Basic Authentication response. Defaults to None.
+                Optional.
             password: A string indicating the password to use for
                 authentication. Defaults to None. Optional.
             proxy: The address of a proxy server, which will be used for

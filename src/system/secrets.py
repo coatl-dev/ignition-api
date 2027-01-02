@@ -112,12 +112,14 @@ def encrypt(*args):
 def getProviders():
     # type: () -> List[SecretProviderMeta]
     """Returns a list of Secret Providers configured in the Secrets
-    Management system on the Gateway. Each list entry includes the name,
-    description, and type of the provider.
+    Management system on the Gateway.
+
+    Each list entry includes the name, description, and type of the
+    provider.
 
     Returns:
-        A List of SecretProviderMeta instances that represent all of
-        the Secret Providers.
+        A List of SecretProviderMeta instances that represent all of the
+        Secret Providers.
     """
     return [
         SecretProviderMeta(

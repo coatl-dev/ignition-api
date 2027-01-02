@@ -158,9 +158,9 @@ def sendPhoneCall(
             supports using Amazon's and Google's voice-to-text
             algorithms, though pricing may vary depending on your Twilio
             subscription. Defaults to "man". Optional.
-        language: The language code for the language to use for
-            text-to-speech generation. Defaults to "en-US" if no
-            language is configured. Optional.
+        language: The language code for the language to use for text-to-
+            speech generation. Defaults to "en-US" if no language is
+            configured. Optional.
         recordCall: Whether to record the calls. Defaults to False.
             Optional.
     """

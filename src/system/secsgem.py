@@ -117,10 +117,10 @@ def enableDisableEquipment(enable, names):
             by this function.
 
     Returns:
-         A List of unicode strings. Each string contains a message about
-         an equipment connection that could not be enabled/disabled. If
-         the list is empty, then all specified equipment connections
-         were successfully modified.
+        A List of unicode strings. Each string contains a message about
+        an equipment connection that could not be enabled/disabled. If
+        the list is empty, then all specified equipment connections were
+        successfully modified.
     """
     print(enable)
     for name in names:
@@ -184,9 +184,9 @@ def getToolProgramDataset():
     programs.
 
     Returns:
-         A Dataset containing information about all stored process
-         programs. Includes the following columns in order: ppid,
-         editDate, bodyFormat.
+        A Dataset containing information about all stored process
+        programs. Includes the following columns in order: ppid,
+        editDate, bodyFormat.
     """
     return BasicDataset()
 
@@ -280,7 +280,7 @@ def toDataSet(secsObject):
             representing a SECS message to convert to a dataset.
 
     Returns:
-         A Dataset representing a SECS message.
+        A Dataset representing a SECS message.
     """
     print(secsObject)
     return BasicDataset()
